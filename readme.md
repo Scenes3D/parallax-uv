@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./img/preview.jpg" alt="Parallax UV Preview" />
+</p>
+
 # Three.js TSL
 
 ## Setup
